@@ -1,5 +1,7 @@
 # 7405X Driver Controls
 
+Everything else (autons, tuning, troubleshooting): [GUIDE.md](GUIDE.md)
+
 ## Buttons
 
 | Control | What it does |

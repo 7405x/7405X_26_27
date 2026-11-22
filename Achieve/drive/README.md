@@ -2,6 +2,8 @@
 
 V5 C++ project for the VEX VS Code extension. It runs a 6-motor drivetrain (3 motors per side) with split arcade controls, an inertial sensor, a single bar lift and a motor claw.
 
+**Full guide (controls, autons, tuning, troubleshooting, using Claude): [GUIDE.md](GUIDE.md)**
+
 ## Before the first run
 1. Open `include/robot-config.h` and set the motor ports, IMU port, cartridge, wheel size and gear ratio.
 2. Put the robot on blocks, push both sticks forward, and check that every wheel spins forward. If one spins backward, flip its `true`/`false` in `src/robot-config.cpp`.
